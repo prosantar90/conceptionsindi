@@ -1,0 +1,21 @@
+/*
+Theme Name: Meliodus
+Theme URI: https://meliodus.org/wordpress-themes/
+Author: Ankan Biswas
+Author URI: https://meliodus.org/author/meliodus
+Description: Theme developed by meliodus team
+Version: 1.0.1
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: meliodus
+*/
+
+
+.complaint-form {
+	width: 800px;
+	margin: 0 auto;
+	box-sizing: border-box;
+	box-shadow: 0 0 20px #ddd;
+	padding: 25px;
+	border-radius: 10px;
+}
